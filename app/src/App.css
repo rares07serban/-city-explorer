@@ -126,3 +126,43 @@ button:disabled {
   text-align: center;
   color: #6b7280;
 }
+.panou {
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.panou h2 {
+  margin: 0 0 0.8rem 0;
+  font-size: 1.15rem;
+}
+
+.panou-controale {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 0.8rem;
+}
+
+.panou-controale input {
+  padding: 0.35rem 0.6rem;
+  border: 1px solid #c3c7cf;
+  border-radius: 7px;
+  font: inherit;
+}
+
+.panou-controale input[type="number"] {
+  width: 65px;
+}
+
+.panou-controale input[type="text"] {
+  width: 130px;
+}
+
+.panou ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
